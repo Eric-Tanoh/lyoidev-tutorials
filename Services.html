@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services - LYOIDEV Tutoring</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(rgba(0, 0, 30, 0.8), rgba(0, 0, 30, 0.8)),
+                  url('LYOIDEV/bg.jpg') no-repeat center center/cover;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      background: rgba(0,0,0,0.7);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo img {
+      height: 50px;
+    }
+
+    .navbar ul {
+      display: flex;
+      list-style: none;
+    }
+
+    .navbar ul li a {
+      color: #fff;
+      padding: 10px 20px;
+      text-decoration: none;
+      transition: 0.3s;
+      font-weight: 500;
+    }
+
+    .navbar ul li a:hover, 
+    .navbar ul li a.active {
+      background: #ff6f61;
+      border-radius: 25px;
+    }
+
+    /* Hero */
+    .hero {
+      height: 65vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+      color: #ddd;
+    }
+
+    /* Buttons */
+    .btn, .btn-secondary {
+      display: inline-block;
+      padding: 12px 30px;
+      margin: 10px;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: 0.3s;
+      font-weight: 600;
+    }
+
+    .btn {
+      background: #ff6f61;
+      color: #fff;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: 2px solid #ff6f61;
+      color: #ff6f61;
+    }
+
+    .btn:hover {
+      background: #e65a50;
+    }
+
+    .btn-secondary:hover {
+      background: #ff6f61;
+      color: #fff;
+    }
+
+    /* Services */
+    .services {
+      padding: 60px 40px;
+      text-align: center;
+    }
+
+    .services h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .services .intro {
+      margin-bottom: 40px;
+      color: #ccc;
+      font-size: 1.1rem;
+    }
+
+    .service-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .card i {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: #ff6f61;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+      font-weight: 600;
+    }
+
+    .card p {
+      margin-bottom: 15px;
+      color: #ddd;
+      font-size: 1rem;
+    }
+
+    .card:hover {
+      transform: translateY(-10px) scale(1.05);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.6);
+    }
+
+    /* Call to Action */
+    .cta {
+      text-align: center;
+      padding: 60px 20px;
+      background: rgba(0,0,0,0.85);
+      margin-top: 50px;
+      border-radius: 15px;
+      max-width: 900px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .cta h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      margin-bottom: 20px;
+      color: #ddd;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      background: rgba(0,0,0,0.9);
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin-bottom: 10px;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    .socials a {
+      margin: 0 10px;
+      color: #ff6f61;
+      font-size: 1.4rem;
+      transition: 0.3s;
+    }
+
+    .socials a:hover {
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="LYOIDEV/logo.png" alt="LYOIDEV Logo">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a class="active" href="services.html">Services</a></li>
+        <li><a href="help.html">Help</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Our Tutoring Services</h1>
+      <p>We provide personalized learning experiences for all levels – Basic, Secondary, Tertiary, and Professional Courses.</p>
+      <a href="#services" class="btn">Explore Courses</a>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <h2>What We Offer</h2>
+    <p class="intro">Our wide range of services are designed to help you succeed in academics and beyond.</p>
+
+    <div class="service-cards">
+      <div class="card">
+        <i class="fas fa-child"></i>
+        <h3>Basic Education</h3>
+        <p>Fun, interactive, and foundational learning for pupils in basic levels.</p>
+        <a href="#" class="btn-secondary">Get Started</a>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-school"></i>
+        <h3>High School Coaching</h3>
+        <p>Expert tutors in core and elective subjects, preparing students for WASSCE & SAT.</p>
+        <a href="#" class="btn-secondary">Enroll Now</a>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-university"></i>
+        <h3>University Tutoring</h3>
+        <p>Guidance in complex courses, project supervision, and academic writing.</p>
+        <a href="#" class="btn-secondary">Join Today</a>
+      </div>
+
+      <div class="card">
+        <i class="fas fa-briefcase"></i>
+        <h3>Professional Training</h3>
+        <p>Specialized skills development in IT, Business, and Certifications.</p>
+        <a href="#" class="btn-secondary">Start Learning</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="cta">
+    <h2>Ready to Start Learning?</h2>
+    <p>Sign up today and join thousands of students excelling with LYOIDEV Tutoring.</p>
+    <a href="help.html" class="btn">Get Help</a>
+    <a href="about.html" class="btn-secondary">Learn More</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2025 LYOIDEV Tutoring. All rights reserved.</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

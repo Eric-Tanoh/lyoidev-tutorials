@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sign In</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(rgba(0, 0, 50, 0.6), rgba(0, 0, 50, 0.6)), url('Cyber.jpg') no-repeat center center/cover;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    form {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 15px;
+      width: 100%;
+      max-width: 600px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      backdrop-filter: blur(10px);
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: 600;
+    }
+
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+    }
+
+    input, select {
+      background-color: rgba(255,255,255,0.8);
+      color: #000;
+    }
+
+    fieldset {
+      border: none;
+    }
+
+    legend {
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .radio-group {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .radio-group label {
+      font-weight: normal;
+    }
+
+    .radio-group input {
+      width: auto;
+      margin-right: 8px;
+    }
+
+    button {
+      background-color: #003366;
+      color: #fff;
+      font-weight: bold;
+      transition: 0.3s ease, color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #fff;
+      color: #003366;
+    }
+
+    span {
+      color: #ff8080;
+    }
+
+    p{
+      display: flex;
+      margin-bottom: 5px;
+      margin-top: 7px;
+      font-weight: 600;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .signin-container{
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 1px;
+      border-radius: 15px;
+      width: 100%;
+      max-width: 600px;
+    }
+
+    .login{
+      background-color: #003366;
+      color: #fff;
+      font-weight: bold;
+      transition: 0.5s ease, color 0.5s ease;
+      width: 12%;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      margin-left: 45%;
+    }
+
+    @media (max-width: 768px) {
+      form {
+        padding: 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      body {
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="signin-container">
+    <form id="SignInForm" action="mailto:ag4evai@gmail.com" method="get" enctype="text/plain">
+      <!-- Name -->
+      <label for="fName">First Name:<span>*</span></label>
+      <input type="text" id="fName" name="fName" required placeholder="First Name">
+
+      <label for="oName">Middle Name:</label>
+      <input type="text" id="oName" name="oName" placeholder="Other Name (optional)">
+
+      <label for="lName">Last Name:<span>*</span></label>
+      <input type="text" id="lName" name="lName" required placeholder="Last Name">
+
+      <!-- Email -->
+      <label for="email">Email Address:<span>*</span></label>
+      <input type="email" id="email" name="email" required placeholder="username@example.com">
+
+      <!-- Password -->
+      <label for="password">Password:<span>*</span></label>
+      <input type="password" id="password" name="password" required placeholder="Enter Password">
+
+      <label for="confirmPassword">Confirm Password:<span>*</span></label>
+      <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Repeat-Password">
+
+      <!-- Phone -->
+      <label for="phone">Phone Number:<span>*</span></label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9][10]" required placeholder="+233 (0) 000 000 000">
+
+      <!-- Date of Birth -->
+      <label for="dob">Date of Birth:<span>*</span></label>
+      <input type="date" id="dob" name="dob" required>
+
+      <!-- City -->
+      <label for="city">City/State:<span>*</span></label>
+      <input type="text" id="city" name="city" required placeholder="Enter your city/state">
+
+      <!-- Gender -->
+      <fieldset>
+        <legend>Gender<span>*</span></legend>
+        <div class="radio-group">
+          <label><input type="radio" name="Gender" value="Male" required> Male</label>
+          <label><input type="radio" name="Gender" value="Female" required> Female</label>
+        </div>
+      </fieldset>
+
+      <!-- Course -->
+      <label for="course">Courses Offered:<span>*</span></label>
+      <select id="course" name="course" required>
+        <option value="">--Select Desired Course--</option>
+        <option value="CE">Computer Engineering</option>
+        <option value="SE">Software Engineering</option>
+        <option value="DA">Data Analysis</option>
+        <option value="DS">Data Science</option>
+        <option value="FD">Full-Stack Development</option>
+        <option value="CY">Cyber Security</option>
+        <option value="CS">Computer Science</option>
+        <option value="EH">Ethical Hacking</option>
+        <option value="MWD">Mobile & Web Development</option>
+        <option value="Other">Others</option>
+      </select>
+
+      <!-- Membership -->
+      <fieldset>
+        <legend>Membership Type<span>*</span></legend>
+        <div class="radio-group">
+          <label><input type="radio" name="membership" value="Monthly" required> Monthly</label>
+          <label><input type="radio" name="membership" value="Yearly" required> Yearly</label>
+        </div>
+      </fieldset>
+
+      <!-- Upload -->
+      <label for="photo">Upload Photo:<span>*</span></label>
+      <input type="file" id="photo" name="photo" accept="image/*" required>
+
+      <!-- Submit -->
+      <button type="submit">Submit</button>
+    </form>
+
+    <!--Log In-->
+    <p>Already have an account?</p>
+    <a href="LogIn.html"><button class="login">Log in</button></a>
+</div>
+</body>
+</html>
